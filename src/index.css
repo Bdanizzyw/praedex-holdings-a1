@@ -1,0 +1,122 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 0 0% 2.7%;
+    --foreground: 0 0% 96.1%;
+    --card: 0 0% 7.1%;
+    --card-foreground: 0 0% 96.1%;
+    --popover: 0 0% 7.1%;
+    --popover-foreground: 0 0% 96.1%;
+    --primary: 43 61% 52%;
+    --primary-foreground: 0 0% 2.7%;
+    --secondary: 0 0% 14.9%;
+    --secondary-foreground: 0 0% 96.1%;
+    --muted: 0 0% 14.9%;
+    --muted-foreground: 0 0% 55.5%;
+    --accent: 43 55% 54%;
+    --accent-foreground: 0 0% 2.7%;
+    --destructive: 0 72% 51%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 0 0% 14.9%;
+    --input: 0 0% 14.9%;
+    --ring: 43 61% 52%;
+    --radius: 0.5rem;
+    --gold: #D4AF37;
+    --gold-amber: #C9A84C;
+    --obsidian: #070707;
+    --onyx: #121212;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  body {
+    @apply bg-background text-foreground;
+    font-family: 'Inter', sans-serif;
+    background-color: #070707;
+    color: #F5F5F7;
+  }
+  h1, h2, h3 {
+    font-family: 'Inter', sans-serif;
+    letter-spacing: -0.02em;
+  }
+}
+
+.font-display {
+  font-family: 'Cormorant Garamond', serif;
+}
+
+.glass {
+  background: rgba(18, 18, 18, 0.7);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border: 0.5px solid rgba(212, 175, 55, 0.2);
+}
+
+.glass-light {
+  background: rgba(18, 18, 18, 0.5);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 0.5px solid rgba(212, 175, 55, 0.15);
+}
+
+.gold-rule {
+  border-bottom: 1px solid #D4AF37;
+}
+
+.gold-text {
+  color: #D4AF37;
+}
+
+.gold-gradient {
+  background: linear-gradient(135deg, #D4AF37 0%, #C9A84C 100%);
+}
+
+.property-card:hover .property-image {
+  transform: scale(1.05);
+  filter: saturate(1.2);
+}
+
+.property-card .quick-view {
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+
+.property-card:hover .quick-view {
+  opacity: 1;
+}
+
+/* Custom map dark tiles */
+.leaflet-container {
+  background: #070707 !important;
+}
+
+/* Gold focus ring */
+*:focus-visible {
+  outline: 2px solid #D4AF37;
+  outline-offset: 4px;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar {
+  width: 4px;
+}
+::-webkit-scrollbar-track {
+  background: #070707;
+}
+::-webkit-scrollbar-thumb {
+  background: #D4AF37;
+  border-radius: 2px;
+}
+
+/* Smooth transitions */
+* {
+  transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+}
